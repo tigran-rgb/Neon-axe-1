@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "neonaxe:item/neon_fire_axe"
+  }
+}

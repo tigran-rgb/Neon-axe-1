@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "neonaxe",
+  "version": "${version}",
+  "name": "Neon Fire Axe",
+  "description": "Adds the Neon Fire Axe: 20 damage, 2 second cooldown, chops trees and disables shields.",
+  "authors": ["Tigran"],
+  "license": "MIT",
+  "icon": "assets/neonaxe/textures/item/neon_fire_axe.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.tigran.neonaxe.NeonAxeMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

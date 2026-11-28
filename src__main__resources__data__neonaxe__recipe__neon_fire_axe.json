@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NN",
+    "NB",
+    " B"
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "neonaxe:neon_fire_axe",
+    "count": 1
+  }
+}
